@@ -1,6 +1,6 @@
 # Прогноз и калибровка вероятности клика по рекламе
 
-[English version](README.md) · [**Открыть тетрадку**](ad_click_probability_modeling_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ**](ad_click_probability_modeling_RU.ipynb)
 
 ## Исходная задача
 

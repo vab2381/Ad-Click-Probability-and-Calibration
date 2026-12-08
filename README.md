@@ -1,6 +1,6 @@
 # Predicting and Calibrating Ad Clicks
 
-[Русская версия](README_RU.md) · [**Open the notebook**](ad_click_probability_modeling_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](ad_click_probability_modeling_RU.ipynb) · [English notebook overview](ad_click_probability_modeling_EN.ipynb)
 
 ## Business objective
 
