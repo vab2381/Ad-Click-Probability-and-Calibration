@@ -1,6 +1,6 @@
-# Ad Click Probability Modeling
+# Predicting and Calibrating Ad Clicks
 
-[Русская версия](README_RU.md)
+[Русская версия](README_RU.md) · [**Open the notebook**](ad_click_probability_modeling_EN.ipynb)
 
 ## Business objective
 
@@ -16,6 +16,10 @@ The final **logistic regression** with all features and **C = 0.1** reached test
 | Test Brier score | ≈ 0.130 |
 | Test log loss | ≈ 0.420 |
 | PR-AUC in separate calibration comparison, raw / isotonic | 0.3373 / 0.3335 |
+
+The notebooks include original saved results. Selected outputs that expose individual records or private environment details are omitted.
+
+![Calibration curve for the click model](results.png)
 
 ## Data and evaluation design
 
@@ -36,5 +40,3 @@ PR-AUC describes click ranking under the observed class mix. The appropriate ope
 ## Project materials
 
 - [Analysis notebook](ad_click_probability_modeling_EN.ipynb)
-
-Public notebooks contain the calculation code. Summary results are reported above. Saved outputs and attachments are omitted from these copies.
