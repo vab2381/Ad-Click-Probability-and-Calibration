@@ -39,4 +39,4 @@ PR-AUC describes click ranking under the observed class mix. The appropriate ope
 
 ## Project materials
 
-- [Analysis notebook](ad_click_probability_modeling_EN.ipynb)
+- [English notebook overview](ad_click_probability_modeling_EN.ipynb)
